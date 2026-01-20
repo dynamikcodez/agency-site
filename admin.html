@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nehira Agency Admin</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+
+<body class="admin-body">
+
+    <!-- Login View -->
+    <div id="login-view" class="login-container">
+        <div class="login-box">
+            <h2 style="margin-bottom: 2rem;">Admin Login</h2>
+            <input type="password" id="admin-password" placeholder="Enter Password">
+            <button class="btn-add" id="login-btn" style="width: 100%;">ACCESS</button>
+            <p style="margin-top: 1rem; font-size: 0.8em; opacity: 0.5;">(Hint: "admin123")</p>
+            <div id="login-error" style="color: #ff0055; margin-top: 10px;" class="hidden">Invalid credentials</div>
+        </div>
+    </div>
+
+    <!-- Dashboard View -->
+    <div id="dashboard-view" class="hidden">
+        <header class="admin-header">
+            <div class="logo">NEHIRA<span style="color: #00f2ea;">AGENCY</span> CMS</div>
+            <div class="admin-nav">
+                <span class="nav-item" onclick="viewSite()">View Site</span>
+                <span class="nav-item logout-btn" id="logout-btn">Logout</span>
+            </div>
+        </header>
+
+        <div class="dashboard-container">
+            <!-- Sidebar -->
+            <aside class="sidebar">
+                <ul>
+                    <li class="active" onclick="switchTab('posts')" id="tab-posts">Blog Posts</li>
+                    <li onclick="switchTab('cases')" id="tab-cases">Case Studies</li>
+                    <li onclick="switchTab('services')" id="tab-services">Services</li>
+                </ul>
+            </aside>
+
+            <!-- Main Content -->
+            <main class="main-content">
+
+                <!-- Blog Posts Section -->
+                <div id="section-posts">
+                    <div class="content-header">
+                        <h2>Blog Posts</h2>
+                        <button class="btn-add" onclick="openEditor('post')">+ New Post</button>
+                    </div>
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Title</th>
+                                <th>Category</th>
+                                <th>Date</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="posts-table-body">
+                            <!-- JS Populated -->
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Case Studies Section -->
+                <div id="section-cases" class="hidden">
+                    <div class="content-header">
+                        <h2>Case Studies</h2>
+                        <button class="btn-add" onclick="openEditor('case')">+ New Case</button>
+                    </div>
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Client Name</th>
+                                <th>Service</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="cases-table-body">
+                            <!-- JS Populated -->
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Services Section (Read Only for now mostly) -->
+                <div id="section-services" class="hidden">
+                    <div class="content-header">
+                        <h2>Services</h2>
+                        <!-- Could add edit later -->
+                    </div>
+                    <p>Services are currently static/hardcoded in this version, but can be editable in V2.</p>
+                </div>
+
+            </main>
+        </div>
+    </div>
+
+    <!-- Editor Modal (Simple Overlay) -->
+    <div id="editor-modal" class="login-container hidden"
+        style="position: fixed; top: 0; left: 0; width: 100%; z-index: 1000; background: rgba(0,0,0,0.8);">
+        <div class="login-box" style="max-width: 600px; text-align: left;">
+            <h3 id="editor-title">Edit Item</h3>
+            <form id="editor-form">
+                <input type="hidden" id="edit-id">
+                <input type="hidden" id="edit-type">
+
+                <label>Title / Name</label>
+                <input type="text" id="edit-title" required>
+
+                <label>Subtitle / Category</label>
+                <input type="text" id="edit-subtitle" required>
+
+                <label>Image URL (Optional)</label>
+                <input type="text" id="edit-image" placeholder="https://...">
+
+                <label>Content / Description</label>
+                <textarea id="edit-content" rows="5"></textarea>
+
+                <div style="display: flex; gap: 10px; justify-content: flex-end;">
+                    <button type="button" class="btn-delete" onclick="closeEditor()"
+                        style="background: #333; color: #fff;">Cancel</button>
+                    <button type="submit" class="btn-add">Save</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/admin.js"></script>
+</body>
+
+</html>

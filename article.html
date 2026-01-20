@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nehira Agency | Article</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Specific Article Styles */
+        .article-container {
+            max-width: 800px;
+            margin: 150px auto 100px;
+            padding: 0 20px;
+        }
+
+        .article-meta {
+            color: rgba(255, 255, 255, 0.6);
+            margin-bottom: 2rem;
+            font-size: 0.9rem;
+        }
+
+        .article-meta span {
+            color: var(--accent-cyan);
+            margin-right: 15px;
+        }
+
+        .article-content {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-top: 3rem;
+            color: rgba(255, 255, 255, 0.9);
+            white-space: pre-wrap;
+            /* Preserves newlines in text content */
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-bottom: 2rem;
+            color: var(--accent-pink);
+            font-weight: 600;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header style="background: rgba(5,5,5,0.95);">
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">NEHIRA<span>AGENCY</span></a>
+                <ul class="nav-links" style="display: flex;">
+                    <li><a href="index.html#blog">Back to Insights</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="article-container" id="article-view">
+        <a href="index.html#blog" class="back-link">&larr; Back to all posts</a>
+
+        <h1 id="art-title">Loading Article...</h1>
+        <div class="article-meta">
+            <span id="art-category">...</span> | <span id="art-date">...</span>
+        </div>
+
+        <div id="art-image-container"
+            style="margin-bottom: 2rem; border-radius: 12px; overflow: hidden; display: none;">
+            <img id="art-image" src="" style="width: 100%;">
+        </div>
+
+        <div class="article-content" id="art-content">
+            <!-- Content -->
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p class="copyright">&copy; 2026 Nehira Agency. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

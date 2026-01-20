@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nehira Agency | Digital Innovation</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+    <!-- Three.js (CDN for now, can be local if requested) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Canvas for 3D Background -->
+    <div id="canvas-container"></div>
+
+    <!-- Navigation -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="#" class="logo">NEHIRA<span>AGENCY</span></a>
+                <div class="menu-toggle" id="mobile-menu">
+                    <span>☰</span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#work">Work</a></li>
+                    <li><a href="#blog">Insights</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <!-- Minimal Admin Link -->
+                    <li><a href="admin.html" style="font-size: 0.8em; opacity: 0.5;">[Admin]</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="hero-content">
+            <h1>Defy The Ordinary.</h1>
+            <p>We are a full‑stack creative and technology agency that blends design, AI, and immersive experiences to
+                help brands stand out in a digital‑first world. From web development and SEO to AR filters and 3D
+                modeling, we deliver strategies and content that drive engagement and growth.</p>
+            <a href="#work" class="btn btn-glow">View Case Studies</a>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <div class="container">
+            <h2 class="section-title">Our <span>Services</span></h2>
+            <div id="services-grid">
+                <!-- Javascript will populate this or we hardcode structure -->
+                <!-- Placeholder for structure -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Studies Section -->
+    <section id="work">
+        <div class="container">
+            <h2 class="section-title">Selected <span>Work</span></h2>
+            <div id="work-grid">
+                <!-- Dynamic Content -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog">
+        <div class="container">
+            <h2 class="section-title">Latest <span>Insights</span></h2>
+            <div id="blog-grid">
+                <!-- Dynamic Content -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <h2 class="section-title">Start a <span>Project</span></h2>
+            <div class="glass-panel" style="max-width: 600px; margin: 0 auto; text-align: center; padding: 3rem 2rem;">
+                <p style="margin-bottom: 2rem; font-size: 1.1rem; opacity: 0.9;">
+                    Ready to elevate your brand? Connect with Nehira Agency.
+                </p>
+                <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
+                    <a href="mailto:nehiraagency@gmail.com" class="btn btn-primary"
+                        style="display: flex; align-items: center; gap: 10px;">
+                        <span>✉️</span> Email Us
+                    </a>
+                    <a href="https://wa.me/919332477424" target="_blank" class="btn btn-glow"
+                        style="display: flex; align-items: center; gap: 10px;">
+                        <span>💬</span> WhatsApp
+                    </a>
+                </div>
+                <p style="margin-top: 2rem; font-size: 0.9rem; opacity: 0.5;">nehiraagency@gmail.com | +91 93324 77424
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="logo">NEHIRA<span>AGENCY</span></div>
+                <div class="socials">
+                    <!-- Social Icons -->
+                </div>
+            </div>
+            <p class="copyright">&copy; 2026 Nehira Agency. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/scene.js"></script>
+</body>
+
+</html>
