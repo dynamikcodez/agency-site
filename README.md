@@ -1,6 +1,6 @@
 # Nehira Agency Website
 
-A sleek, slightly futuristic agency website built with vanilla HTML, CSS, JavaScript, and Three.js. This project features a client-side "Admin" panel that uses `localStorage` to simulate content management.
+An agency website built with vanilla HTML, CSS, JavaScript, and Three.js. This project features a client-side "Admin" panel that uses `localStorage` to simulate content management.
 
 ## Project Structure
 
